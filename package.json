@@ -1,0 +1,32 @@
+{
+  "name": "onisys-print-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "agent.js",
+  "bin": "agent.js",
+  "pkg": {
+    "assets": [
+      "node_modules/pdf-to-printer/**/*",
+      "vendor/Win64/SumatraPDF.exe",
+      "vendor/SumatraPDF.exe"
+    ]
+  },
+  "scripts": {
+    "prebuild:bundle": "esbuild agent.js --platform=node --format=cjs --bundle --outfile=agent.bundle.cjs --external:pdf-to-printer",
+    "build:mac:arm64": "npm run prebuild:bundle && pkg -t node18-macos-arm64 --out-path dist agent.bundle.cjs",
+    "build:mac:x64": "npm run prebuild:bundle && pkg -t node18-macos-x64   --out-path dist agent.bundle.cjs",
+    "build:win": "npm run prebuild:bundle && pkg -t node18-win-x64     --out-path dist agent.bundle.cjs"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "pdf-to-printer": "^5.4.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.11",
+    "pkg": "^5.8.1"
+  }
+}

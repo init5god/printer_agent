@@ -1,0 +1,119 @@
+# ---------------------------------------------------------
+# macOS system files
+# ---------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.Icon?
+*.swp
+*.swo
+.fseventsd
+.nfs*
+
+# ---------------------------------------------------------
+# Node.js & dependencies
+# ---------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# ---------------------------------------------------------
+# pkg build outputs
+# ---------------------------------------------------------
+dist/
+build/
+*.exe
+*.pkg
+*.app
+*.msi
+*.deb
+*.snap
+*.asar
+
+# snapshot artifacts from pkg runtime (read-only filesystem)
+snapshot/
+snapshot.manifest
+
+# ---------------------------------------------------------
+# Logs and runtime data
+# ---------------------------------------------------------
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+coverage/
+.nyc_output/
+
+# ---------------------------------------------------------
+# Local user data
+# ---------------------------------------------------------
+# Onisys Print Agent extracted files
+.onisys-print-agent/
+# Prevent accidental commit of the extracted SumatraPDF binary
+SumatraPDF.exe
+
+# ---------------------------------------------------------
+# Temporary files
+# ---------------------------------------------------------
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.old
+*.orig
+
+# ---------------------------------------------------------
+# Editors / IDEs
+# ---------------------------------------------------------
+# VSCode
+.vscode/
+.history/
+# JetBrains
+.idea/
+*.iml
+# Sublime
+*.sublime-workspace
+*.sublime-project
+
+# ---------------------------------------------------------
+# OS / Misc backup files
+# ---------------------------------------------------------
+*~
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# ---------------------------------------------------------
+# Optional: test artifacts
+# ---------------------------------------------------------
+coverage/
+test-output/
+jest-test-results.json
+
+# ---------------------------------------------------------
+# Optional: GitHub Actions / CI artifacts
+# ---------------------------------------------------------
+.github/workflows/.DS_Store
+.github/workflows/*-cache/
+
